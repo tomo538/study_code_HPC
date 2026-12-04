@@ -19,7 +19,7 @@
   - `実験記録_off_time調査.txt` … 調査記録（仮説・方法・結果・考察の形式）
 - `dataset/` … off_time などの結果 JSON とグラフ用スクリプト
 - `修論実験/` `卒論結果/` `外れ値実験/` `確認用/` `実験結果後期先行*/` `修士条件/` … 過去の結果 SVG（git 管理外）
-- `docs/` … サーバー情報（`servers.md`）、決めたこと（`decisions.md`）
+- `docs/` … サーバー情報（`servers.md`）、決めたこと（`decisions.md`）、セカンドプランの計画と最初の作業指示書（`second_plan.md`）
 - `reports/` … 実験ごとのレポート（`reports/README.md` の形式で書く）
 - `meetings/` … 会議の文字起こし・議事録・作業指示書
 - `.claude/skills/` … Skill（transcribe → meeting-notes → work-order）
