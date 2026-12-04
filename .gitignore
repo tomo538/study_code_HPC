@@ -1,0 +1,34 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.DS_Store
+
+**/datasets/*
+!**/datasets/README.md
+**/data/*
+!**/data/README.md
+**/dataset/*
+!**/dataset/README.md
+実験結果後期先行/
+実験結果後期先行_Re/
+外れ値実験/
+確認用/
+修士実験/
+修論実験/
+卒論結果/
+*.svg
+# 会議の録音（文字起こしは meetings/raw に残す）
+meetings/audio/
+*.m4a
+*.mp3
+*.wav
+
+# 会議の文字起こし（公開リポジトリなので入れない）
+meetings/raw/
+
+# 例外: コードは入れる
+!hcrsimpy-main/HCRSimPY/data/*
+!dataset/*.py
+.venv_backup/
